@@ -1,0 +1,75 @@
+---
+import { heroStats } from '../../utils/hero/heroStats';
+---
+
+<div class="flex flex-col justify-center px-16 pt-28 pb-20">
+  <div class="flex items-center gap-3 mb-10">
+    <div class="w-10 h-px wrapper"></div>
+    <span class="text-xs font-semibold uppercase tracking-[0.2em] title">
+      Environmental Scientist · Public Speaker
+    </span>
+  </div>
+
+  <h1 class="font-display font-black leading-[1.04] mb-7 slogan">
+    Bridging Science
+    <br />
+    <span>and Public</span>
+    <br />
+    Discourse
+  </h1>
+
+  <p class="text-lg leading-relaxed max-w-[440px] mb-12 competency-breaf">
+    Two decades of fieldwork, peer-reviewed research, and ecological advocacy —
+    translated into compelling narratives for global audiences and
+    decision-makers.
+  </p>
+
+  <div class="flex gap-4">
+    <button
+      onclick="() => scrollTo('contact')"
+      class="px-8 py-4 text-sm font-bold text-white tracking-wider uppercase transition-all subscribe-forward-btn"
+      onmouseenter=`e =>
+          ((e.currentTarget as HTMLButtonElement).style.background = '#2E6047')`
+      onmouseleave=`e =>
+          ((e.currentTarget as HTMLButtonElement).style.background = '#1D4130')`
+    >
+      Book for an Event
+    </button>
+    <button
+      onclick="() => scrollTo('speaking')"
+      class="px-8 py-4 text-sm font-semibold tracking-wide transition-all topics-navigate-btn"
+      onmouseenter=`e => {
+          const el = e.currentTarget as HTMLButtonElement;
+          el.style.borderColor = 'rgba(255,255,255,0.5)';
+          el.style.color = '#ffffff';
+        }`
+      onmouseleave=`e => {
+          const el = e.currentTarget as HTMLButtonElement;
+          el.style.borderColor = 'rgba(255,255,255,0.18)';
+          el.style.color = 'rgba(255,255,255,0.75)';
+        }`
+    >
+      View Topics →
+    </button>
+  </div>
+
+  {/* Stats row */}
+  <div class="mt-16 pt-10 grid grid-cols-3 gap-8 stats-wrapper">
+    {
+      heroStats.map(stat => (
+        <div>
+          <div class="font-display font-black text-4xl mb-1 stats-value">
+            {stat.value}
+          </div>
+          <div class="text-xs uppercase tracking-widest stats-label">
+            {stat.label}
+          </div>
+        </div>
+      ))
+    }
+  </div>
+</div>
+
+<style lang="scss">
+  @use './LeftColumn.scss';
+</style>

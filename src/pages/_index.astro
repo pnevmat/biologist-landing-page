@@ -1,0 +1,24 @@
+---
+import Nav from '../components/Nav/Nav.astro';
+import HeroSection from '../layouts/HeroSection/HeroSection.astro';
+
+export const prerender = true;
+
+const scrollTo = (id: string) => {
+  document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' });
+};
+
+// const { mainCategories, subCategories, products } = Astro.props;
+---
+
+<div class="min-h-screen font-sans homePage">
+  {/* ─── NAV ─── */}
+  <Nav />
+  <HeroSection />
+</div>
+
+<style lang="scss" is:global>
+  @use './_common.scss';
+</style>
+
+<script src="./index.ts"></script>

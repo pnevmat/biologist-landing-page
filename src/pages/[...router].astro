@@ -1,0 +1,33 @@
+---
+//// System imports ////
+import MainLayout from '../layouts/MainLayout.astro';
+import router from '../utils/system/router.ts';
+
+import type { Prop } from '../utils/system/router';
+
+//// Your code imports ////
+
+// Api requests impots //
+
+// Props builder import //
+import handleProps from '../utils/handleProps.ts';
+
+export async function getStaticPaths() {
+  // Requests launches or mock arrays of objects
+
+  const { props, pages } = handleProps();
+
+  //// System funcs launches ////
+  const paths = router(props, pages);
+
+  return paths;
+}
+
+interface Props extends Prop {}
+// Here you get the props you've passed to router func
+const { Page, props } = Astro.props;
+---
+
+<MainLayout title={props.pageTitle}>
+  {() => <Page {...props} />}
+</MainLayout>

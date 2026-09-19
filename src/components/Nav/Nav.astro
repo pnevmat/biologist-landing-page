@@ -1,0 +1,43 @@
+---
+import { navButtons } from '../../utils/nav/navButtons';
+---
+
+<nav
+  class="fixed top-0 left-0 right-0 z-50 transition-all duration-400 navBarStyles"
+  id="nav-bar"
+>
+  <div
+    class="max-w-7xl mx-auto px-10 flex items-center justify-between h-[68px]"
+  >
+    <button
+      onclick="() => window.scrollTo({ top: 0, behavior: 'smooth' })"
+      class="font-display font-bold text-base tracking-tight transition-colors scientistNameStyles"
+      id="scientist-name"
+    >
+      Dr. Elena Vasquez
+    </button>
+    <div class="flex items-center gap-8">
+      {
+        navButtons.map(({ label, id }) => (
+          <button
+            onclick="() => scrollTo(id)"
+            class="text-sm font-medium tracking-wide transition-colors navBtnsStyles"
+            id={id}
+          >
+            {label}
+          </button>
+        ))
+      }
+      <button
+        onclick="() => scrollTo('contact')"
+        class="px-5 py-2 text-sm font-semibold text-white tracking-wide transition-all contactNavBtn"
+      >
+        Book for an Event
+      </button>
+    </div>
+  </div>
+</nav>
+
+<style lang="scss">
+  @use './Nav.scss';
+</style>
