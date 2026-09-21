@@ -1,0 +1,14 @@
+.aboutSection {
+  background: #f2f0e8;
+}
+
+.py-32 {
+  padding-block: calc(var(--spacing) * 32);
+}
+
+.wrapper {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 5rem;
+  align-items: start;
+}

@@ -1,0 +1,24 @@
+.gallery-section {
+  background: #1c2b38;
+}
+
+.decor-line {
+  background: #4a7a5e;
+}
+
+.section-title {
+  color: #6db38a;
+}
+
+.section-slogan {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.max-w-\[280px\] {
+  max-width: 280px;
+}
+
+.gallery-container {
+  grid-template-columns: 2fr 1fr 1fr;
+  grid-template-rows: 320px 240px;
+}

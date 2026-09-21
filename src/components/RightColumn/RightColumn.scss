@@ -1,29 +1,5 @@
-.overflow-hidden {
-  overflow: hidden;
-}
-
-.justify-center {
-  justify-content: center;
-}
-
-.items-center {
-  align-items: center;
-}
-
-.flex {
-  display: flex;
-}
-
-.relative {
-  position: relative;
-}
-
 .inset-0 {
   inset: calc(var(--spacing) * 0);
-}
-
-.absolute {
-  position: absolute;
 }
 
 .background-wrapper {
@@ -56,14 +32,6 @@
     transparent 55%
   );
   filter: blur(24px);
-}
-
-.object-cover {
-  object-fit: cover;
-}
-
-.w-full {
-  width: 100%;
 }
 
 .h-full {

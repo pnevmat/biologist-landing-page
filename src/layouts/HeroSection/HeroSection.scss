@@ -1,12 +1,12 @@
-.min-h-screen {
-  min-height: 100vh;
-}
-
-.grid {
-  display: grid;
-}
-
 .heroSection {
   background: #1c2b38;
   grid-template-columns: 1fr 1fr;
+}
+
+.justify-center {
+  justify-content: center;
+}
+
+.gap-8 {
+  gap: calc(var(--spacing) * 8);
 }

@@ -1,6 +1,9 @@
 ---
 import Nav from '../components/Nav/Nav.astro';
 import HeroSection from '../layouts/HeroSection/HeroSection.astro';
+import AboutSection from '../layouts/AboutSection/AboutSection.astro';
+import SpeakingTopicsSection from '../layouts/SpeakingTopicsSection/SpeakingTopicsSection.astro';
+import GallerySection from '../layouts/GallerySection/GallerySection.astro';
 
 export const prerender = true;
 
@@ -14,7 +17,14 @@ const scrollTo = (id: string) => {
 <div class="min-h-screen font-sans homePage">
   {/* ─── NAV ─── */}
   <Nav />
+  {/* ─── HERO ─── */}
   <HeroSection />
+  {/* ─── ABOUT ─── */}
+  <AboutSection />
+  {/* ─── SPEAKING TOPICS ─── */}
+  <SpeakingTopicsSection />
+  {/* ─── GALLERY ─── */}
+  <GallerySection />
 </div>
 
 <style lang="scss" is:global>

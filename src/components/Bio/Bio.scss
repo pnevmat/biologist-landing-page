@@ -1,0 +1,67 @@
+.pt-2 {
+  padding-top: calc(var(--spacing) * 2);
+}
+
+.mb-6 {
+  margin-bottom: calc(var(--spacing) * 6);
+}
+
+.decore-line {
+  background: #1d4130;
+}
+
+.section-name-text {
+  color: #4a7a5e;
+}
+
+.title {
+  font-size: clamp(2rem, 3vw, 3rem);
+  color: #1c2b38;
+}
+
+.leading-\[1\.08\] {
+  --tw-leading: 1.08;
+  line-height: 1.08;
+}
+
+.mb-9 {
+  margin-bottom: calc(var(--spacing) * 9);
+}
+
+.bio-text-wrapper {
+  color: #4a5560;
+}
+
+.leading-\[1\.8\] {
+  --tw-leading: 1.8;
+  line-height: 1.8;
+}
+
+.bio-credentials-wrapper {
+  border-top: 1px solid #d0cbbd;
+  padding-top: 2rem;
+}
+
+.gap-x-8 {
+  column-gap: calc(var(--spacing) * 8);
+}
+
+.grid-cols-2 {
+  grid-template-columns: repeat(2, minmax(0px, 1fr));
+}
+
+.mt-10 {
+  margin-top: calc(var(--spacing) * 10);
+}
+
+.bio-credential-container {
+  border-bottom: 1px solid #d0cbbd;
+}
+
+.bio-credential-name {
+  color: #8b9a8e;
+}
+
+.bio-credential-description {
+  color: #1c2b38;
+}

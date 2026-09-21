@@ -1,0 +1,18 @@
+---
+import Portrait from '../../components/Portrait/Portrait.astro';
+import Bio from '../../components/Bio/Bio.astro';
+---
+
+<section id="about" class="aboutSection py-32">
+  <div class="wrapper max-w-7xl mx-auto px-10">
+    {/* Portrait */}
+    <Portrait />
+
+    {/* Bio */}
+    <Bio />
+  </div>
+</section>
+
+<style lang="scss">
+  @use './AboutSection.scss';
+</style>

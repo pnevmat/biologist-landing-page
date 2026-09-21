@@ -1,0 +1,39 @@
+---
+import TopicCard from '../../components/TopicCard/TopicCard.astro';
+import { speakingTopics } from '../../utils/speakingTopics/speakingTopics';
+---
+
+<section id="speaking" class="speaking-topics-section py-28">
+  <div class="max-w-7xl mx-auto px-10">
+    <div class="flex items-end justify-between mb-16">
+      <div>
+        <div class="flex items-center gap-3 mb-5">
+          <div class="decore-line w-8 h-px"></div>
+          <span
+            class="section-name text-xs font-semibold uppercase tracking-[0.2em]"
+          >
+            Speaking
+          </span>
+        </div>
+        <h2 class="section-title font-display font-black leading-[1.1]">
+          Keynote Topics
+          <br />& Expertise
+        </h2>
+      </div>
+      <p
+        class="section-slogan max-w-[300px] text-sm leading-relaxed text-right"
+      >
+        Each presentation is tailored to your audience — from policy forums to
+        corporate sustainability summits to academic symposia.
+      </p>
+    </div>
+
+    <div class="grid grid-cols-3 gap-5">
+      {speakingTopics.map((topic, i) => <TopicCard topic={topic} />)}
+    </div>
+  </div>
+</section>
+
+<style lang="scss">
+  @use './SpeakingTopicsSection.scss';
+</style>

@@ -1,0 +1,44 @@
+---
+import GalleryImage from '../../components/GalleryImage/GalleryImage.astro';
+import { galleryImgs } from '../../utils/gallery/galleryImgs';
+---
+
+<section class="gallery-section py-28">
+  <div class="max-w-7xl mx-auto px-10">
+    <div class="flex items-end justify-between mb-12">
+      <div>
+        <div class="flex items-center gap-3 mb-5">
+          <div class="w-8 h-px"></div>
+          <span
+            class="section-title text-xs font-semibold uppercase tracking-[0.2em]"
+          >
+            Gallery
+          </span>
+        </div>
+        <h2
+          class="font-display font-black text-white leading-[1.1]"
+          style={{ fontSize: 'clamp(2rem, 2.8vw, 2.75rem)' }}
+        >
+          In the Field &
+          <br />
+          On the Stage
+        </h2>
+      </div>
+      <p
+        class="section-slogan max-w-[280px] text-sm leading-relaxed text-right"
+      >
+        From Amazonian research stations to the world's leading conference
+        stages.
+      </p>
+    </div>
+
+    {/* Grid */}
+    <div class="gallery-container grid gap-3">
+      {galleryImgs.map(img => <GalleryImage image={img} />)}
+    </div>
+  </div>
+</section>
+
+<style lang="scss">
+  @use './GallerySection.scss';
+</style>

@@ -1,0 +1,33 @@
+.flex-shrink-0 {
+  flex-shrink: 0;
+}
+
+.decore-line {
+  left: -12px;
+  top: 40px;
+  bottom: 40px;
+  width: 3px;
+  background: linear-gradient(to bottom, #1d4130, #4a7a5e);
+}
+
+.portrait-img {
+  height: 520px;
+  filter: grayscale(10%) contrast(1.04);
+}
+
+.description-container {
+  background: #ffffff;
+  border-left: 3px solid #1d4130;
+}
+
+.mt-0 {
+  margin-top: calc(var(--spacing) * 0);
+}
+
+.description-title {
+  color: #4a7a5e;
+}
+
+.description-text {
+  color: #1c2b38;
+}

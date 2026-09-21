@@ -1,0 +1,64 @@
+---
+import { bioCredentials } from '../../utils/bio/bioCredentials';
+---
+
+<div class="pt-2">
+  <div class="flex items-center gap-3 mb-6">
+    <div class="decore-line w-8 h-px"></div>
+    <span
+      class="section-name-text text-xs font-semibold uppercase tracking-[0.2em]"
+    >
+      About
+    </span>
+  </div>
+  <h2 class="title font-display font-black leading-[1.08] mb-9">
+    Twenty Years at the
+    <br />
+    Intersection of Science
+    <br />
+    and Society
+  </h2>
+
+  <div class="bio-text-wrapper space-y-5 text-base leading-[1.8]">
+    <p>
+      Dr. Elena Vasquez is a field ecologist, conservation biologist, and
+      science communicator whose research spans terrestrial biodiversity,
+      freshwater systems, and the human dimensions of environmental change. She
+      holds a Ph.D. in Ecology from Stanford University and a postdoctoral
+      fellowship from the Max Planck Institute for Evolutionary Biology.
+    </p>
+    <p>
+      Over two decades of fieldwork across six continents — from the Amazon
+      rainforest to the Siberian taiga — her peer-reviewed contributions have
+      informed national conservation policy in over a dozen countries. Her work
+      has been published in{' '}
+      <em>Nature</em>, <em>Science</em>, <em>PNAS</em>, and the{' '}
+      <em>Journal of Applied Ecology</em>.
+    </p>
+    <p>
+      As a speaker, Dr. Vasquez translates complex ecological science into
+      gripping, policy-relevant narratives. She has presented at TEDx, the World
+      Economic Forum's Annual Meeting, COP28, and over sixty international
+      academic and industry conferences worldwide.
+    </p>
+  </div>
+
+  <div class="bio-credentials-wrapper mt-10 grid grid-cols-2 gap-x-8">
+    {
+      bioCredentials.map(item => (
+        <div class="bio-credential-container py-4">
+          <div class="bio-credential-name text-xs uppercase tracking-widest font-semibold mb-1">
+            {item.label}
+          </div>
+          <div class="bio-credential-description text-sm font-semibold">
+            {item.value}
+          </div>
+        </div>
+      ))
+    }
+  </div>
+</div>
+
+<style lang="scss">
+  @use './Bio.scss';
+</style>

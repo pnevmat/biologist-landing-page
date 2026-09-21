@@ -3,15 +3,6 @@
   transition-duration: 400ms;
 }
 
-.transition-all {
-  transition-property: all;
-  transition-timing-function: var(
-    --tw-ease,
-    var(--default-transition-timing-function)
-  );
-  transition-duration: var(--tw-duration, var(--default-transition-duration));
-}
-
 .z-50 {
   z-index: 50;
 }
@@ -32,47 +23,8 @@
   position: fixed;
 }
 
-.font-sans {
-  font-family: var(--font-sans);
-}
-
-.px-10 {
-  padding-inline: calc(var(--spacing) * 10);
-}
-
-.justify-between {
-  justify-content: space-between;
-}
-
-.items-center {
-  align-items: center;
-}
-
-.max-w-7xl {
-  max-width: var(--container-7xl);
-}
-
 .h-\[68px\] {
   height: 68px;
-}
-
-.flex {
-  display: flex;
-}
-
-.mx-auto {
-  margin-inline: auto;
-}
-
-.transition-colors {
-  transition-property:
-    color, background-color, border-color, outline-color, text-decoration-color,
-    fill, stroke, --tw-gradient-from, --tw-gradient-via, --tw-gradient-to;
-  transition-timing-function: var(
-    --tw-ease,
-    var(--default-transition-timing-function)
-  );
-  transition-duration: var(--tw-duration, var(--default-transition-duration));
 }
 
 .tracking-tight {
@@ -80,45 +32,9 @@
   letter-spacing: var(--tracking-tight);
 }
 
-.font-bold {
-  --tw-font-weight: var(--font-weight-bold);
-  font-weight: var(--font-weight-bold);
-}
-
-.text-base {
-  font-size: var(--text-base);
-  line-height: var(--tw-leading, var(--text-base--line-height));
-}
-
-.font-display {
-  font-family: var(--font-display);
-}
-
-.gap-8 {
-  gap: calc(var(--spacing) * 8);
-}
-
-.items-center {
-  align-items: center;
-}
-
-.flex {
-  display: flex;
-}
-
 .tracking-wide {
   --tw-tracking: var(--tracking-wide);
   letter-spacing: var(--tracking-wide);
-}
-
-.font-medium {
-  --tw-font-weight: var(--font-weight-medium);
-  font-weight: var(--font-weight-medium);
-}
-
-.text-sm {
-  font-size: var(--text-sm);
-  line-height: var(--tw-leading, var(--text-sm--line-height));
 }
 
 .navBarStyles {
@@ -159,21 +75,8 @@
   color: #ffffff;
 }
 
-.text-white {
-  color: var(--color-white);
-}
-
-.font-semibold {
-  --tw-font-weight: var(--font-weight-semibold);
-  font-weight: var(--font-weight-semibold);
-}
-
 .py-2 {
   padding-block: calc(var(--spacing) * 2);
-}
-
-.px-5 {
-  padding-inline: calc(var(--spacing) * 5);
 }
 
 .contactNavBtn {
