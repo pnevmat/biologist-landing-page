@@ -1,0 +1,55 @@
+.contact-section {
+  background: #1d4130;
+}
+
+.contact-section-wrapper {
+  display: grid;
+  grid-template-columns: 1fr 460px;
+  gap: 5rem;
+  align-items: start;
+}
+
+.contact-section-decor-line {
+  background: #4a7a5e;
+}
+
+.contact-section-tag {
+  color: #6db38a;
+}
+
+.contact-section-title {
+  font-size: clamp(2.2rem, 3vw, 3.25rem);
+}
+
+.contact-section-text {
+  color: rgba(255, 255, 255, 0.58);
+}
+
+.max-w-6xl {
+  max-width: var(--container-6xl);
+}
+
+.mb-8 {
+  margin-bottom: calc(var(--spacing) * 8);
+}
+
+.space-y-6 {
+  :where(& > :not(:last-child)) {
+    --tw-space-y-reverse: 0;
+    margin-block-start: calc(
+      calc(var(--spacing) * 6) * var(--tw-space-y-reverse)
+    );
+    margin-block-end: calc(
+      calc(var(--spacing) * 6) * calc(1 - var(--tw-space-y-reverse))
+    );
+  }
+}
+
+.gap-6 {
+  gap: calc(var(--spacing) * 6);
+}
+
+.text-xl {
+  font-size: var(--text-xl);
+  line-height: var(--tw-leading, var(--text-xl--line-height));
+}

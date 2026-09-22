@@ -12,11 +12,6 @@
   box-shadow: 0 10px 32px rgba(29, 65, 48, 0.1);
 }
 
-.border {
-  border-style: var(--tw-border-style);
-  border-width: 1px;
-}
-
 .duration-200 {
   --tw-duration: 200ms;
   transition-duration: 200ms;
@@ -43,10 +38,6 @@
 .leading-snug {
   --tw-leading: var(--leading-snug);
   line-height: var(--leading-snug);
-}
-
-.mb-3 {
-  margin-bottom: calc(var(--spacing) * 3);
 }
 
 .topic-description {

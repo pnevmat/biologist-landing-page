@@ -1,0 +1,21 @@
+---
+const { contact } = Astro.props;
+---
+
+<div class="flex items-start gap-4">
+  <span class="text-xl mt-0.5">{contact.icon}</span>
+  <div>
+    <div
+      class="contact-label text-xs uppercase tracking-widest font-semibold mb-1"
+    >
+      {contact.label}
+    </div>
+    <div class="contact-text text-sm">
+      {contact.value}
+    </div>
+  </div>
+</div>
+
+<style lang="scss">
+  @use './Contact.scss';
+</style>

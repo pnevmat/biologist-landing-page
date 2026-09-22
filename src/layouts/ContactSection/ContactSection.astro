@@ -1,0 +1,43 @@
+---
+import Contact from '../../components/Contact/Contact.astro';
+import ContactForm from '../../components/ContactForm/ContactForm.astro';
+import { contacts } from '../../utils/contact/contacts';
+---
+
+<section id="contact" class="contact-section py-28">
+  <div class="contact-section-wrapper max-w-6xl mx-auto px-10">
+    {/* Copy */}
+    <div class="pt-2">
+      <div class="flex items-center gap-3 mb-6">
+        <div class="contact-section-decor-line w-8 h-px"></div>
+        <span
+          class="contact-section-tag text-xs font-semibold uppercase tracking-[0.2em]"
+        >
+          Speaking Inquiries
+        </span>
+      </div>
+      <h2
+        class="contact-section-title font-display font-black text-white leading-[1.08] mb-8"
+      >
+        Let's Bring Science
+        <br />
+        to Your Audience
+      </h2>
+      <p class="contact-section-text text-lg leading-relaxed mb-12">
+        Available for keynote presentations, panel discussions, academic
+        lectures, and corporate sustainability seminars worldwide. Dr. Vasquez's
+        team responds to all serious inquiries within 48 business hours.
+      </p>
+      <div class="flex flex-col gap-6 space-y-6">
+        {contacts.map(item => <Contact contact={item} />)}
+      </div>
+    </div>
+
+    {/* Form */}
+    <ContactForm />
+  </div>
+</section>
+
+<style lang="scss" is:global>
+  @use './ContactSection.scss';
+</style>

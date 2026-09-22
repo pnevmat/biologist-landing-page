@@ -13,7 +13,6 @@ let scrolled = {
 
 const onScroll = () => {
   scrolled.setScrolled(window.scrollY > 50);
-  console.log('Scrolled: ', scrolled.scrolled);
   scrolled.scrolled
     ? navBar?.classList.add('scrolled')
     : navBar?.classList.remove('scrolled');
