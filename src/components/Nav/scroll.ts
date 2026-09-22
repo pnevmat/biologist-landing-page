@@ -12,9 +12,6 @@ const navBtnsIds = [
   'book-event',
 ];
 
-console.log('Scroll to ids: ', scrollToIds);
-console.log('Nav buttons ids: ', navBtnsIds);
-
 const scrollTo = (id: string | object) => {
   const settings = { behavior: 'smooth' };
   if (typeof id === 'object') {
@@ -31,5 +28,4 @@ navBtnsIds.forEach((id, i) => {
   document
     .getElementById(id)
     ?.addEventListener('click', () => scrollTo(scrollToId));
-  console.log('Event listener placed with scroll to id: ', scrollToId);
 });
