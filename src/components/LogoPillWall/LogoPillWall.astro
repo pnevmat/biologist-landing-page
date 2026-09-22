@@ -1,0 +1,20 @@
+---
+import { logos } from '../../utils/credentials/logos';
+---
+
+<div class="wrapper mt-4 pt-8">
+  <div class="sub-title text-xs uppercase tracking-widest font-semibold mb-5">
+    Affiliated Institutions
+  </div>
+  <div class="flex flex-wrap gap-2">
+    {
+      logos.map(org => (
+        <span class="logo-styles px-3 py-1.5 text-xs font-medium">{org}</span>
+      ))
+    }
+  </div>
+</div>
+
+<style lang="scss">
+  @use './LogoPillWall.scss';
+</style>

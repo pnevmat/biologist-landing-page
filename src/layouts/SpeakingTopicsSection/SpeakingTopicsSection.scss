@@ -2,31 +2,23 @@
   background: #ffffff;
 }
 
-.mb-16 {
-  margin-bottom: calc(var(--spacing) * 16);
-}
-
-.decore-line {
+.speaking-topics-decore-line {
   background: #1d4130;
 }
 
-.section-name {
+.speaking-topics-section-name {
   color: #4a7a5e;
 }
 
-.section-title {
+.speaking-topics-section-title {
   font-size: clamp(2rem, 2.8vw, 2.75rem);
   color: #1c2b38;
 }
 
-.section-slogan {
+.speaking-topics-section-slogan {
   color: #8b9a8e;
 }
 
 .max-w-\[300px\] {
   max-width: 300px;
-}
-
-.gap-5 {
-  gap: calc(var(--spacing) * 5);
 }

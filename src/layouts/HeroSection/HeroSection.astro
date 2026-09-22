@@ -4,7 +4,7 @@ import RightColumn from '../../components/RightColumn/RightColumn.astro';
 ---
 
 {/* ─── HERO ─── */}
-<section class="min-h-screen grid heroSection">
+<section class="hero-section min-h-screen grid">
   {/* Left column */}
   <LeftColumn />
 
@@ -12,6 +12,6 @@ import RightColumn from '../../components/RightColumn/RightColumn.astro';
   <RightColumn />
 </section>
 
-<style lang="scss">
+<style lang="scss" is:global>
   @use './HeroSection.scss';
 </style>

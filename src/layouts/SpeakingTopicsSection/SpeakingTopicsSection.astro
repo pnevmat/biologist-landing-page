@@ -8,20 +8,22 @@ import { speakingTopics } from '../../utils/speakingTopics/speakingTopics';
     <div class="flex items-end justify-between mb-16">
       <div>
         <div class="flex items-center gap-3 mb-5">
-          <div class="decore-line w-8 h-px"></div>
+          <div class="speaking-topics-decore-line w-8 h-px"></div>
           <span
-            class="section-name text-xs font-semibold uppercase tracking-[0.2em]"
+            class="speaking-topics-section-name text-xs font-semibold uppercase tracking-[0.2em]"
           >
             Speaking
           </span>
         </div>
-        <h2 class="section-title font-display font-black leading-[1.1]">
+        <h2
+          class="speaking-topics-section-title font-display font-black leading-[1.1]"
+        >
           Keynote Topics
           <br />& Expertise
         </h2>
       </div>
       <p
-        class="section-slogan max-w-[300px] text-sm leading-relaxed text-right"
+        class="speaking-topics-section-slogan max-w-[300px] text-sm leading-relaxed text-right"
       >
         Each presentation is tailored to your audience — from policy forums to
         corporate sustainability summits to academic symposia.
@@ -34,6 +36,6 @@ import { speakingTopics } from '../../utils/speakingTopics/speakingTopics';
   </div>
 </section>
 
-<style lang="scss">
+<style lang="scss" is:global>
   @use './SpeakingTopicsSection.scss';
 </style>

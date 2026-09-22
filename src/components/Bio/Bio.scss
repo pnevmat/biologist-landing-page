@@ -2,10 +2,6 @@
   padding-top: calc(var(--spacing) * 2);
 }
 
-.mb-6 {
-  margin-bottom: calc(var(--spacing) * 6);
-}
-
 .decore-line {
   background: #1d4130;
 }
@@ -44,10 +40,6 @@
 
 .gap-x-8 {
   column-gap: calc(var(--spacing) * 8);
-}
-
-.grid-cols-2 {
-  grid-template-columns: repeat(2, minmax(0px, 1fr));
 }
 
 .mt-10 {

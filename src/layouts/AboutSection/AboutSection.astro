@@ -3,8 +3,8 @@ import Portrait from '../../components/Portrait/Portrait.astro';
 import Bio from '../../components/Bio/Bio.astro';
 ---
 
-<section id="about" class="aboutSection py-32">
-  <div class="wrapper max-w-7xl mx-auto px-10">
+<section id="about" class="about-section py-32">
+  <div class="about-section-wrapper max-w-7xl mx-auto px-10">
     {/* Portrait */}
     <Portrait />
 
@@ -13,6 +13,6 @@ import Bio from '../../components/Bio/Bio.astro';
   </div>
 </section>
 
-<style lang="scss">
+<style lang="scss" is:global>
   @use './AboutSection.scss';
 </style>

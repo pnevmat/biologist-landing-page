@@ -8,9 +8,9 @@ import { galleryImgs } from '../../utils/gallery/galleryImgs';
     <div class="flex items-end justify-between mb-12">
       <div>
         <div class="flex items-center gap-3 mb-5">
-          <div class="decor-line w-8 h-px"></div>
+          <div class="gallery-decor-line w-8 h-px"></div>
           <span
-            class="section-title text-xs font-semibold uppercase tracking-[0.2em]"
+            class="gallery-section-title text-xs font-semibold uppercase tracking-[0.2em]"
           >
             Gallery
           </span>
@@ -25,7 +25,7 @@ import { galleryImgs } from '../../utils/gallery/galleryImgs';
         </h2>
       </div>
       <p
-        class="section-slogan max-w-[280px] text-sm leading-relaxed text-right"
+        class="gallery-section-slogan max-w-[280px] text-sm leading-relaxed text-right"
       >
         From Amazonian research stations to the world's leading conference
         stages.
@@ -39,6 +39,6 @@ import { galleryImgs } from '../../utils/gallery/galleryImgs';
   </div>
 </section>
 
-<style lang="scss">
+<style lang="scss" is:global>
   @use './GallerySection.scss';
 </style>

@@ -1,0 +1,38 @@
+.wrapper {
+  border-top: 1px solid #d0cbbd;
+}
+
+.sub-title {
+  color: #8b9a8e;
+}
+
+.logo-styles {
+  border: 1px solid #c8c2b4;
+  color: #4a5560;
+  border-radius: 2px;
+  background: #ffffff;
+}
+
+.pt-8 {
+  padding-top: calc(var(--spacing) * 8);
+}
+
+.mt-4 {
+  margin-top: calc(var(--spacing) * 4);
+}
+
+.gap-2 {
+  gap: calc(var(--spacing) * 2);
+}
+
+.flex-wrap {
+  flex-wrap: wrap;
+}
+
+.py-1\.5 {
+  padding-block: calc(var(--spacing) * 1.5);
+}
+
+.px-3 {
+  padding-inline: calc(var(--spacing) * 3);
+}

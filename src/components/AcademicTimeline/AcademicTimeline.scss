@@ -1,0 +1,42 @@
+.sub-title {
+  color: #8b9a8e;
+  border-bottom: 1px solid #d0cbbd;
+}
+
+.decoratives-wrapper {
+  width: 16px;
+  flex-shrink: 0;
+}
+
+.dot-styles {
+  background: #1d4130;
+  margin-top: 4px;
+}
+
+.decor-line {
+  background: #d0cbbd;
+}
+
+.year-text {
+  color: #8b9a8e;
+}
+
+.item-title-text {
+  color: #1c2b38;
+}
+
+.item-sub-text {
+  color: #8b9a8e;
+}
+
+.pt-1 {
+  padding-top: calc(var(--spacing) * 1);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+.mt-0\.5 {
+  margin-top: calc(var(--spacing) * 0.5);
+}

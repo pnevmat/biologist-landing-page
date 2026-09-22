@@ -1,0 +1,28 @@
+---
+import { engagements } from '../../utils/credentials/engagements';
+---
+
+<h3 class="sub-title text-xs font-bold uppercase tracking-widest mb-6 pb-4">
+  Notable Engagements & Publications
+</h3>
+<div>
+  {
+    engagements.map((item, i, arr) => (
+      <div class="flex gap-5">
+        <div class="decor-wrapper flex flex-col items-center pt-1">
+          <div class="dot w-2 h-2 rounded-full flex-shrink-0" />
+          {i < arr.length - 1 && <div class="decor-line flex-1 w-px my-2" />}
+        </div>
+        <div class="pb-6">
+          <div class="engagement-year font-mono text-xs mb-1">{item.year}</div>
+          <div class="engagement-title text-sm font-semibold">{item.title}</div>
+          <div class="engagement-sub text-xs mt-0.5">{item.sub}</div>
+        </div>
+      </div>
+    ))
+  }
+</div>
+
+<style lang="scss">
+  @use './NotableEngagements.scss';
+</style>
