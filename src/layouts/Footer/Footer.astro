@@ -1,0 +1,27 @@
+---
+import { socialLinks } from '../../utils/footer/socialLinks';
+---
+
+<footer class="footer-section py-6">
+  <div class="max-w-7xl mx-auto px-10 flex items-center justify-between">
+    <span class="footer-tag font-display font-bold text-sm">
+      Dr. Elena Vasquez
+    </span>
+    <span class="footer-copywrite text-xs">
+      © 2025 · Environmental Science & Public Advocacy
+    </span>
+    <div class="flex gap-6">
+      {
+        socialLinks.map(link => (
+          <a href="#" class="footer-link text-xs font-medium transition-colors">
+            {link}
+          </a>
+        ))
+      }
+    </div>
+  </div>
+</footer>
+
+<style lang="scss" is:global>
+  @use './Footer.scss';
+</style>

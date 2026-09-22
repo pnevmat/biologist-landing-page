@@ -1,0 +1,23 @@
+.footer-section {
+  background: #131e27;
+}
+
+.footer-tag {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+.footer-copywrite {
+  color: rgba(255, 255, 255, 0.22);
+}
+
+.footer-link {
+  color: rgba(255, 255, 255, 0.35);
+}
+
+.footer-link:hover {
+  color: rgba(255, 255, 255, 0.8);
+}
+
+.py-6 {
+  padding-block: calc(var(--spacing) * 6);
+}

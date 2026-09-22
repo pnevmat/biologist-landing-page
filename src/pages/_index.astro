@@ -6,6 +6,7 @@ import SpeakingTopicsSection from '../layouts/SpeakingTopicsSection/SpeakingTopi
 import GallerySection from '../layouts/GallerySection/GallerySection.astro';
 import CredentialsSection from '../layouts/CredentialsSection/CredentialsSection.astro';
 import ContactSection from '../layouts/ContactSection/ContactSection.astro';
+import Footer from '../layouts/Footer/Footer.astro';
 
 export const prerender = true;
 
@@ -31,6 +32,8 @@ const scrollTo = (id: string) => {
   <CredentialsSection />
   {/* ─── CONTACT ─── */}
   <ContactSection />
+  {/* ─── FOOTER ─── */}
+  <Footer />
 </div>
 
 <style lang="scss" is:global>
