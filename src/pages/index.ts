@@ -2,7 +2,9 @@ import { navButtons } from '../utils/nav/navButtons';
 
 const navBar = document.getElementById('nav-bar');
 const scientistName = document.getElementById('scientist-name');
-const navBtnElements = navButtons.map(btn => document.getElementById(btn.id));
+const navBtnElements = navButtons.map(btn =>
+  document.getElementById(btn.label),
+);
 
 let scrolled = {
   scrolled: false,

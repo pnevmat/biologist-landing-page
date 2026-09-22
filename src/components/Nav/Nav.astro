@@ -10,7 +10,6 @@ import { navButtons } from '../../utils/nav/navButtons';
     class="max-w-7xl mx-auto px-10 flex items-center justify-between h-[68px]"
   >
     <button
-      onclick="() => window.scrollTo({ top: 0, behavior: 'smooth' })"
       class="font-display font-bold text-base tracking-tight transition-colors scientistNameStyles"
       id="scientist-name"
     >
@@ -18,19 +17,18 @@ import { navButtons } from '../../utils/nav/navButtons';
     </button>
     <div class="flex items-center gap-8">
       {
-        navButtons.map(({ label, id }) => (
+        navButtons.map(({ label }) => (
           <button
-            onclick="() => scrollTo(id)"
             class="text-sm font-medium tracking-wide transition-colors navBtnsStyles"
-            id={id}
+            id={label}
           >
             {label}
           </button>
         ))
       }
       <button
-        onclick="() => scrollTo('contact')"
         class="px-5 py-2 text-sm font-semibold text-white tracking-wide transition-all contactNavBtn"
+        id="book-event"
       >
         Book for an Event
       </button>
@@ -41,3 +39,5 @@ import { navButtons } from '../../utils/nav/navButtons';
 <style lang="scss">
   @use './Nav.scss';
 </style>
+
+<script src="./scroll.ts"></script>
