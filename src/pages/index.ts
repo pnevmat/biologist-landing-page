@@ -1,10 +1,4 @@
-import { navButtons } from '../utils/nav/navButtons';
-
 const navBar = document.getElementById('nav-bar');
-const scientistName = document.getElementById('scientist-name');
-const navBtnElements = navButtons.map(btn =>
-  document.getElementById(btn.label),
-);
 
 let scrolled = {
   scrolled: false,
@@ -18,14 +12,6 @@ const onScroll = () => {
   scrolled.scrolled
     ? navBar?.classList.add('scrolled')
     : navBar?.classList.remove('scrolled');
-  scrolled.scrolled
-    ? scientistName?.classList.add('scrolled')
-    : scientistName?.classList.remove('scrolled');
-  navBtnElements.forEach(elem =>
-    (elem as HTMLButtonElement).classList[scrolled.scrolled ? 'add' : 'remove'](
-      'scrolled',
-    ),
-  );
 };
 
 window.addEventListener('scroll', onScroll, { passive: true });
