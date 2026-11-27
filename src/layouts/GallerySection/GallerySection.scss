@@ -11,6 +11,7 @@
 }
 
 .gallery-section-slogan {
+  font-size: clamp(2rem, 2.8vw, 2.75rem);
   color: rgba(255, 255, 255, 0.4);
 }
 
@@ -53,7 +54,6 @@
 
   .gallery-section-slogan {
     font-size: clamp(1.8rem, 2.8vw, 2.75rem);
-    // style={{ fontSize: 'clamp(2rem, 2.8vw, 2.75rem)' }}
   }
 }
 

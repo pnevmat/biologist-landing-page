@@ -22,15 +22,10 @@
   padding-block: calc(var(--spacing) * 6);
 }
 
-@media screen and (max-width: 1023px) {
+@media screen and (max-width: 767px) {
   .footer-container.px-10 {
     flex-direction: column;
     gap: calc(var(--spacing) * 5);
     padding-inline: calc(var(--spacing) * 5);
   }
-
-  // .social-links-container.gap-6 {
-  //   gap: calc(var(--spacing) * 1);
-  //   flex-wrap: wrap;
-  // }
 }

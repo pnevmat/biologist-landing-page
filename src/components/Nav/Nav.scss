@@ -133,6 +133,10 @@
 }
 
 @media screen and (max-width: 1023px) {
+  .nav-buttons-wrapper {
+    gap: calc(var(--spacing) * 4);
+  }
+
   .contactNavBtn {
     padding-block: calc(var(--spacing) * 1);
   }
