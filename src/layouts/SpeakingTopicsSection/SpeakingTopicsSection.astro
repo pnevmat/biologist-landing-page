@@ -4,8 +4,8 @@ import { speakingTopics } from '../../utils/speakingTopics/speakingTopics';
 ---
 
 <section id="speaking" class="speaking-topics-section py-28">
-  <div class="max-w-7xl mx-auto px-10">
-    <div class="flex items-end justify-between mb-16">
+  <div class="speaking-topics-container max-w-7xl mx-auto px-10">
+    <div class="speaking-topics-title flex items-end justify-between mb-16">
       <div>
         <div class="flex items-center gap-3 mb-5">
           <div class="speaking-topics-decore-line w-8 h-px"></div>
@@ -30,7 +30,7 @@ import { speakingTopics } from '../../utils/speakingTopics/speakingTopics';
       </p>
     </div>
 
-    <div class="grid grid-cols-3 gap-5">
+    <div class="topics-container grid grid-cols-3 gap-5">
       {speakingTopics.map((topic, i) => <TopicCard topic={topic} />)}
     </div>
   </div>

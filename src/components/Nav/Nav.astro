@@ -7,7 +7,7 @@ import { navButtons } from '../../utils/nav/navButtons';
   id="nav-bar"
 >
   <div
-    class="max-w-7xl mx-auto px-10 flex items-center justify-between h-[68px]"
+    class="nav-container max-w-7xl mx-auto px-10 flex items-center justify-between h-[68px]"
   >
     <button
       class="font-display font-bold text-base tracking-tight transition-colors scientistNameStyles"
@@ -15,23 +15,27 @@ import { navButtons } from '../../utils/nav/navButtons';
     >
       Dr. Elena Vasquez
     </button>
-    <div class="flex items-center gap-8">
-      {
-        navButtons.map(({ label }) => (
-          <button
-            class="text-sm font-medium tracking-wide transition-colors navBtnsStyles"
-            id={label}
-          >
-            {label}
-          </button>
-        ))
-      }
-      <button
-        class="px-5 py-2 text-sm font-semibold text-white tracking-wide transition-all contactNavBtn"
-        id="book-event"
-      >
-        Book for an Event
-      </button>
+    <div class="nav-buttons-container">
+      <div class="flex items-center gap-8 buttons-wrapper">
+        <div class="nav-buttons-wrapper transition-all">
+          {
+            navButtons.map(({ label }) => (
+              <button
+                class="text-sm font-medium tracking-wide transition-colors navBtnsStyles"
+                id={label}
+              >
+                {label}
+              </button>
+            ))
+          }
+        </div>
+        <button
+          class="px-5 py-2 text-sm font-semibold text-white tracking-wide transition-all contactNavBtn"
+          id="book-event"
+        >
+          Book for an Event
+        </button>
+      </div>
     </div>
   </div>
 </nav>

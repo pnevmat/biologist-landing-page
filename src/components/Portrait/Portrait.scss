@@ -27,3 +27,38 @@
 .description-text {
   color: #1c2b38;
 }
+
+@media screen and (max-width: 767px) {
+  .portrait-container {
+    display: none;
+  }
+}
+
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+  .portrait-container {
+    top: 17%;
+    left: 52%;
+  }
+}
+
+@media screen and (max-width: 1279px) {
+  .portrait-container {
+    position: absolute;
+    width: calc(var(--container-lg) * 0.5);
+  }
+
+  .decore-line {
+    left: calc(var(--container-lg) * 0.5 + 12px);
+  }
+
+  .portrait-container img {
+    height: calc(var(--container-lg) * 0.75);
+  }
+}
+
+@media screen and (min-width: 1024px) and (max-width: 1279px) {
+  .portrait-container {
+    top: 6%;
+    left: 62%;
+  }
+}

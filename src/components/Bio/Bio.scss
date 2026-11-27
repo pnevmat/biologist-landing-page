@@ -48,3 +48,24 @@
 .bio-credential-description {
   color: #1c2b38;
 }
+
+@media screen and (max-width: 767px) {
+  .title {
+    font-size: clamp(1.8rem, 3vw, 3rem);
+  }
+}
+
+@media screen and (min-width: 768px) and (max-width: 1023px) {
+  .short-paragraph {
+    max-width: calc(var(--container-lg) * 0.5);
+    margin-right: auto;
+  }
+}
+
+@media screen and (min-width: 1024) and (max-width: 1279px) {
+  .short-paragraph {
+    display: inline-block;
+    width: 100%;
+    max-width: calc(var(--container-lg) * 0.9);
+  }
+}

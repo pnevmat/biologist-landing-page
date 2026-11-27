@@ -28,13 +28,19 @@ import { contacts } from '../../utils/contact/contacts';
         lectures, and corporate sustainability seminars worldwide. Dr. Vasquez's
         team responds to all serious inquiries within 48 business hours.
       </p>
+      <div class="form-mobile-wrapper">
+        {/* Form Mobile */}
+        <ContactForm />
+      </div>
       <div class="flex flex-col gap-6 space-y-6">
         {contacts.map(item => <Contact contact={item} />)}
       </div>
     </div>
 
-    {/* Form */}
-    <ContactForm />
+    <div class="form-pc-wrapper">
+      {/* Form PC */}
+      <ContactForm />
+    </div>
   </div>
 </section>
 

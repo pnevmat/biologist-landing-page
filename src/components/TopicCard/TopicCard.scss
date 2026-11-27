@@ -55,3 +55,9 @@
 .mt-6 {
   margin-top: calc(var(--spacing) * 6);
 }
+
+@media screen and (max-width: 1023px) {
+  .card-container {
+    padding: calc(var(--spacing) * 5);
+  }
+}

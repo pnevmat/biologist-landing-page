@@ -2,13 +2,6 @@
   background: #1d4130;
 }
 
-.contact-section-wrapper {
-  display: grid;
-  grid-template-columns: 1fr 460px;
-  gap: 5rem;
-  align-items: start;
-}
-
 .contact-section-decor-line {
   background: #4a7a5e;
 }
@@ -48,4 +41,49 @@
 .text-xl {
   font-size: var(--text-xl);
   line-height: var(--tw-leading, var(--text-xl--line-height));
+}
+
+@media screen and (max-width: 379px) {
+  .contact-section-wrapper.px-10 {
+    padding-inline: calc(var(--spacing) * 4);
+  }
+}
+
+@media screen and (max-width: 767px) {
+  .contact-section-title {
+    font-size: clamp(2rem, 3vw, 3.25rem);
+  }
+}
+
+@media screen and (min-width: 380px) and (max-width: 767px) {
+  .contact-section-wrapper.px-10 {
+    padding-inline: calc(var(--spacing) * 8);
+  }
+}
+
+@media screen and (max-width: 1023px) {
+  .contact-section.py-28 {
+    padding-block: calc(var(--spacing) * 16);
+  }
+
+  .form-pc-wrapper {
+    display: none;
+  }
+
+  .form-mobile-wrapper {
+    margin-bottom: 60px;
+  }
+}
+
+@media screen and (min-width: 1024px) {
+  .contact-section-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 460px;
+    gap: 5rem;
+    align-items: start;
+  }
+
+  .form-mobile-wrapper {
+    display: none;
+  }
 }
